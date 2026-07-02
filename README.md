@@ -9,7 +9,7 @@ O comando `"Set-ExecutionPolicy RemoteSigned -Force"` Modifica a diretiva de seg
 
 ## 2. Requisição do Pacote de Update Oficial Microsoft 
 ```powershell
-Set-ExecutionPolicy RemoteSigned -Force
+Install-Module -Name PSWindowsUpdate -Force
 ```
 O comando `"Install-Module -Name PSWindowsUpdate -Force"` Realiza a requisição e a implantação automatizada do pacote PSWindowsUpdate a partir do repositório oficial. Estende os recursos nativos do terminal, introduzindo novos cmdlets para a gerência avançada de correções
 
